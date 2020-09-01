@@ -28,6 +28,7 @@
   - [이미지 레이지 로딩](https://github.com/brightchul/bmart-10/wiki/Image-Lazy-Loading)
   - [Context와 Reducer를 이용한 전역상태관리](https://github.com/brightchul/bmart-10/wiki/Context-Reducer)
   - [Selenium을 활용한 웹크롤링 방법](https://github.com/brightchul/bmart-10/wiki/Selenium%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9B%B9-%ED%81%AC%EB%A1%A4%EB%A7%81)
+  - [React Component Design](https://github.com/brightchul/bmart-10/wiki/React-Component-Design)
 
 [📒 B마트 기획서](https://docs.google.com/presentation/d/1Gpiz_4jD_yiq9a-ML7j73ceZXoYINcdev6DNCGnBqw4/edit#slide=id.p)
 
