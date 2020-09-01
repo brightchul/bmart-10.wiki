@@ -38,4 +38,4 @@
 
 [⭐️ 우리의 백로그 ⭐️](https://docs.google.com/spreadsheets/d/1cvmnnuSAGKfRWAFApBuniJiyAdSG_LrFhdVNddxkAoM/edit?usp=sharing)
 
-[🖼 우리의 피그마 🖼](https://www.figma.com/file/cHdeYrmK2LIKH0Ka3cwUVn/B%EB%A7%88%ED%8A%B8-10(B%2B%EB%A7%88%ED%8A%B8)?node-id=20%3A9)
+[🖼 우리의 피그마 🖼](https://www.figma.com/file/kqqJyIoVZfvwslxpfEyZbh/B%EB%A7%88%ED%8A%B8-10-B-%EB%A7%88%ED%8A%B8-_bak?node-id=48%3A26)
